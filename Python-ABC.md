@@ -89,7 +89,7 @@ class list(object)
 >>> sys.maxint
 >>> 9223372036854775807
 
->>> sys.maxint+1
+>>> sys.maxint + 1
 >>> 9223372036854775808L
 
 >>> 999999 ** 9
