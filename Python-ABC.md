@@ -560,7 +560,9 @@ for i, j in itertools.izip(seq1, seq2):
     foo(i, j)
 ```
 
-## 函数
+# 函数
+
+## 基础的函数
 
 ```python
 def funcA():
@@ -580,6 +582,12 @@ def funcD(msg, times):
     for i in range(times):
         print msg
 
+def funcE(msg, times):
+    ''' 多个参数，多个返回 '''
+    new_msg = msg * times
+    return new_msg, True
+
+
 >>>funcA()
 >>>funcB('hello world')
 hello world
@@ -592,6 +600,9 @@ count a sheep count a sheep
 哈
 哈
 哈
+>>>new_msg, status = funcE('哈', 5)
+>>>print new_msg, status
+哈哈哈哈哈哈 True
     
 ```
 
