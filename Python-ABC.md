@@ -1,7 +1,7 @@
 ---
 # Python ABC
 
-`此文档，参考了豆瓣su27老师以前写的内容`
+`此文档，参考引用了豆瓣su27老师以前写的内容`
 
 ---
 ### Python: 优雅而健壮的编程语言
@@ -240,6 +240,7 @@ u'\u4f60\u597d'
 - list: `[1, 2, 3, 4, 5]`
 - dict: `{'Teacher': 'tony', 'Team Members': ['不比', '字母同学', ...]}`
 - set: `set([1, 2, 3])`
+
 ---
 
 ## list
@@ -297,6 +298,7 @@ u'\u4f60\u597d'
 >>> map(add, seq, seq)
 [0, 2, 4, 6, 8, 10, 12, 14]
 ```
+
 ---
 ## 列表解析
 ### A.
@@ -346,6 +348,7 @@ u'\u4f60\u597d'
 # 可以这样写:
 >>> [(x, y) for x in [1,2,3] for y in [3,1,4] if x != y]
 ```
+
 ---
 ### dict
 
@@ -372,6 +375,7 @@ u'\u4f60\u597d'
 >>> Kid['like']
 {'laptop': 'mac', 'book': ['LOTR']}
 ```
+
 ---
 
 ## set
@@ -385,6 +389,7 @@ u'\u4f60\u597d'
 ### 子集的判断:
 
 `issubset`, `issuperset`, `&gt;`, `&lt;`
+
 ---
 
 ## tuple
@@ -405,6 +410,7 @@ Traceback (most recent call last):
   File "<stdin>", line 1, in <module>
 TypeError: unhashable type: 'list'
 >>> d[(1,2)] = 1
+
 ```
 
 - mutable: list, dict, set, 类实例
@@ -436,6 +442,7 @@ TypeError: unhashable type: 'list'
 >>> word
 ('hello',)
 ```
+
 ---
 
 ## tuple
@@ -456,6 +463,7 @@ TypeError: unhashable type: 'list'
 >>> a, b = {"a":1, "b":2}
 >>> a, b = {"a":1, "b":2}.iteritems()
 ```
+
 ---
 
 # 控制流
@@ -523,6 +531,7 @@ def find_cat(cat, boxes):
     else:
         print "We have lost the cat."
 ```
+
 ---
 
 ## 循环
