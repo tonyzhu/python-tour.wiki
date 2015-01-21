@@ -563,21 +563,34 @@ for i, j in itertools.izip(seq1, seq2):
 ## 函数
 
 ```python
-def func():
+def funcA():
     ''' 无参数，无返回'''
     pass
 
-def func(msg):
+def funcB(msg):
     ''' 有参数, 无返回 '''
     print msg
 
-def func(msg,):
+def funcC(msg):
     ''' 有参数, 又返回'''
     return msg * 2
 
-def fun(msg, times):
+def funcD(msg, times):
     ''' 多个参数 '''
     for i in range(times):
         print msg
+
+>>>funcA()
+>>>funcB('hello world')
+hello world
+>>>new_msg = funcC('count a sheep ')
+>>>print new_msg
+count a sheep count a sheep 
+>>>funcD('哈', 5)
+哈
+哈
+哈
+哈
+哈
     
 ```
