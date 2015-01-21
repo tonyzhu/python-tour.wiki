@@ -1,6 +1,8 @@
 ---
 # Python ABC
 
+#### 此文档，参考了豆瓣su27老师以前写的内容
+
 ---
 ### Python: 优雅而健壮的编程语言
 
@@ -11,6 +13,7 @@
 - 各种编程范式
 
 - 扩展库众多
+
 ---
 
 - 动态语言
@@ -96,6 +99,7 @@ class list(object)
 - float: `1.1`
 
 - complex: `(9+3j)`
+
 ---
 
 ## 数值运算
@@ -274,6 +278,7 @@ u'\u4f60\u597d'
 ['a', 'b', 'n']
 ```
 ---
+
 ## FP tools for list
 
 ### filter
@@ -317,6 +322,7 @@ u'\u4f60\u597d'
 ```
 
 ---
+
 ## 列表解析: 多变量及过滤条件
 ### exam A: flatten a list
 
@@ -367,6 +373,7 @@ u'\u4f60\u597d'
 {'laptop': 'mac', 'book': ['LOTR']}
 ```
 ---
+
 ## set
 
 ### set的修改:
@@ -379,6 +386,7 @@ u'\u4f60\u597d'
 
 `issubset`, `issuperset`, `&gt;`, `&lt;`
 ---
+
 ## tuple
 - 元组是不可变类型
 
@@ -429,6 +437,7 @@ TypeError: unhashable type: 'list'
 ('hello',)
 ```
 ---
+
 ## tuple
 
 - Unpacking
@@ -477,6 +486,7 @@ else:
 ```
 
 ---
+
 ## 分支
 
 - `if(not)`通过计算bool()来判断，因此可以直接利用对象的bool()值
@@ -514,6 +524,7 @@ def find_cat(cat, boxes):
         print "We have lost the cat."
 ```
 ---
+
 ## 循环
 - Example A
 
@@ -541,7 +552,6 @@ for i, j in itertools.izip(seq1, seq2):
 ```
 
 ## 函数
-- Example A
 
 ```python
 def func():
