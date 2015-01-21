@@ -594,3 +594,20 @@ count a sheep count a sheep
 哈
     
 ```
+
+---
+### 书目推荐
+
+- a byte of python, 非常简单
+- python核心编程, 入门必备看过都说好
+- python cookbook, 进阶可以瞧瞧
+- 可爱的Python, 国人作品，我没看过
+- python源码剖析, 进阶成高手必备
+
+---
+
+### Tips:
+
+- 养成好的习惯：PEP8
+- 提问的艺术：先Google，再Stackoverflow，再问周围的人
+- 使用github：1.代码版本控制；2.发现更多优秀的Code和Coder； 3.看Tony写这些东西。
