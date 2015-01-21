@@ -6,15 +6,11 @@
 
 - 高级
 
-- 易学易读易维护
-
 - 兼顾解释性和编译性的优点
 
-- 面向对象
+- 各种编程范式
 
-- 一些函数化编程的结构
-
-- 高效快速，扩展库众多
+- 扩展库众多
 ---
 
 - 动态语言
@@ -46,14 +42,14 @@ int
 ---
 
 
+### 工具
+- python：解释器
 
-- python
+- ipython：漂亮的交互式解释器
 
-- ipython
+- help()：帮助文档
 
-- help()
-
-- docstring
+- docstring：代码内帮助文档
 
 ```python
 >>> help(list)
@@ -137,17 +133,17 @@ class list(object)
 - 字符串的切片和成员操作
 
 ```python
->>> s = 'hello douban'
+>>> s = 'hello world!'
 >>> s[1:5]
 'ello'
 >>> s[:5]
 'hello'
 >>> s[-6:]
-'douban'
+'world!'
 
->>> 'dou' in s
+>>> 'world' in s
 True
->>> 'yah' in s
+>>> 'haha' in s
 False
 ```
 ---
@@ -203,24 +199,24 @@ for i in seq:
 
 - str:
 
- - `'douban.com'`
- - `'\xe8\xb1\x86\xe7\x93\xa3'`
+ - `'python'`
+ - `'\xe4\xbd\xa0\xe5\xa5\xbd'`
 
 - unicode
 
- - `u'\u8c46\u74e3'`
+ - `u'\u4f60\u597d'`
 
 - 转换
 
 ```python
->>> '豆瓣'
-'\xe8\xb1\x86\xe7\x93\xa3'
+>>> '你好'
+'\xe4\xbd\xa0\xe5\xa5\xbd'
 
->>> '豆瓣'.decode('utf8')
-u'\u8c46\u74e3'
+>>> '你好'.decode('utf8')
+u'\u4f60\u597d'
 
->>> u'\u8c46\u74e3'.encode('utf8')
-'\xe8\xb1\x86\xe7\x93\xa3'
+>>> u'\u4f60\u597d'.encode('utf8')
+'\xe4\xbd\xa0\xe5\xa5\xbd'
 ```
 ---
 
@@ -236,9 +232,9 @@ u'\u8c46\u74e3'
 ---
 
 ## 容器
-### tuple: `(1000001, 'ahbei')` , `(1,)`
+### tuple: `(1, 'hello')` , `(1,)`
 ### list: `[1, 2, 3, 4, 5]`
-### dict: `{'CEO': 'ahbei', 'Team Members': ['brant', 'hongqn', ...]}`
+### dict: `{'Teacher': 'tony', 'Team Members': ['不比', '字母同学', ...]}`
 ### set: `set([1, 2, 3])`
 ---
 
@@ -258,15 +254,6 @@ u'\u8c46\u74e3'
 7
 ```
 
-- 使用`list.insert`模拟队列不如 `collections.deque`
-
-```python
->>> from collections import deque
->>> queue = deque(["Eric", "John", "Michael"])
->>> queue.append("Terry") # Terry arrives
->>> queue.popleft() # The first to arrive now leaves
-'Eric'
-```
 ---
 ## list
 
@@ -367,13 +354,13 @@ u'\u8c46\u74e3'
 ```
 
 - set: `d['name'] = 'Jim'`, `update`, `setdefault`
-- delete: `del d['CEO']`, `pop`, `popitem`, `clear`
+- delete: `del d['Teacher']`, `pop`, `popitem`, `clear`
 - get: `get`, `has_key` (deprecated), `keys`, `values`, `items`
 - iter: `iterkeys`, `itervalues`, `iteritems`
 - `copy`, `deepcopy`
 
 ```python
->>> Kid = {'h': '165', 'like': {'laptop': 'mac', 'book': []}}
+>>> Kid = {'h': '170', 'like': {'laptop': 'mac', 'book': []}}
 >>> Kim = Kid.copy()
 >>> Kim['like']['book'].append('LOTR')
 >>> Kid['like']
@@ -460,46 +447,6 @@ TypeError: unhashable type: 'list'
 >>> a, b = {"a":1, "b":2}
 >>> a, b = {"a":1, "b":2}.iteritems()
 ```
----
-## collections
-
-Specialized container datatypes, providing
-alternatives to Python’s general purpose built-in containers,
-`dict`, `list`, `set`, and `tuple`.
-
-### Counter
-
-```python
->>> c = Counter(a=4, b=2, c=0, d=-2)
->>> d = Counter(a=1, b=2, c=3, d=4)
->>> list(c.elements())
-['a', 'a', 'a', 'a', 'b', 'b']
->>> c.subtract(d)
->>> c
-Counter({'a': 3, 'b': 0, 'c': -3, 'd': -6})
-
-# An example:
->>> words = re.findall(r'\w+', open('hamlet.txt').read().lower())
->>> Counter(words).most_common(10)
-[('the', 1143), ('and', 966), ('to', 762), ('of', 669), ('i', 631),
- ('you', 554),  ('a', 546), ('my', 514), ('hamlet', 471), ('in', 451)]
- ```
----
-## collections
-- OrderedDict
-
-```python
->>> d = OrderedDict([('first', 1),
-...                  ('second', 2),
-...                  ('third', 3)])
->>> d.items()
-[('first', 1), ('second', 2), ('third', 3)]
-```
-
-- deque
-- defaultdict
-- namedtuple
-
 ---
 
 # 控制流
@@ -598,6 +545,20 @@ for i, j in itertools.izip(seq1, seq2):
 
 ```python
 def func():
+    ''' 无参数，无返回'''
     pass
+
+def func(msg):
+    ''' 有参数, 无返回 '''
+    print msg
+
+def func(msg,):
+    ''' 有参数, 又返回'''
+    return msg * 2
+
+def fun(msg, times):
+    ''' 多个参数 '''
+    for i in range(times):
+        print msg
     
 ```
