@@ -1,7 +1,7 @@
 ---
 # Python ABC
 
-#### 此文档，参考了豆瓣su27老师以前写的内容
+`此文档，参考了豆瓣su27老师以前写的内容`
 
 ---
 ### Python: 优雅而健壮的编程语言
@@ -227,19 +227,19 @@ u'\u4f60\u597d'
 
 ## 字符串的方法
 
-### find, index, rfind, rindex, count
-### startswith, endswith, isalpha, isdigit, isalnum, islower, isupper, isspace
-### encode, decode, lower, upper, strip, lstrip, rstrip, replace
-### split, rsplit, splitlines
-### join
+- find, index, rfind, rindex, count
+- startswith, endswith, isalpha, isdigit, isalnum, islower, isupper, isspace
+- encode, decode, lower, upper, strip, lstrip, rstrip, replace
+- split, rsplit, splitlines
+- join
 
 ---
 
 ## 容器
-### tuple: `(1, 'hello')` , `(1,)`
-### list: `[1, 2, 3, 4, 5]`
-### dict: `{'Teacher': 'tony', 'Team Members': ['不比', '字母同学', ...]}`
-### set: `set([1, 2, 3])`
+- tuple: `(1, 'hello')` , `(1,)`
+- list: `[1, 2, 3, 4, 5]`
+- dict: `{'Teacher': 'tony', 'Team Members': ['不比', '字母同学', ...]}`
+- set: `set([1, 2, 3])`
 ---
 
 ## list
