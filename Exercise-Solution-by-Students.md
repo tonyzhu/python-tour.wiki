@@ -1,5 +1,6 @@
 # 题目1
 ```
+这里只记录了一下代码，和简单的注释~
 while True:
     print("Please input two num ...")
     a,b = raw_input().split(" ")
