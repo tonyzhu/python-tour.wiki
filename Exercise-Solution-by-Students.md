@@ -1,6 +1,36 @@
 # 题目1
 .....
 
+while True:
+    print("Please input two num ...")
+    a,b = raw_input().split(" ")
+    a = int(a)
+    b = int(b)
+    # 输入0，0则退出程序
+    if a == 0 and b == 0:
+        break
+    # a >= b则重新输入，即重新开始此循环
+    elif a >= b:
+        print("Error,Please input again:")
+        continue
+    # 如果上述两种例外都排除，则程序继续向下执行
+    # 遍历a和b中间的每一个数
+    for i in range(a+1, b):
+        # 先假定它是素数，下面开始检验
+        flag = True
+        # 1和非正整数都不是素数
+        if i <= 1:
+            flag = False
+        else:
+            for j in range(2, int(i**0.5)+1): #循环上限是i**0.5，在range中要加1
+                if i % j == 0:
+                    flag = False
+                    break
+        # 输出素数
+        if flag:
+            print (i)
+
+
 # 题目2
 初版：
 ```
