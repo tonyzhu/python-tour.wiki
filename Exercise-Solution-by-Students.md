@@ -3,7 +3,10 @@
 
 # 题目2
 初版：
-import math
+`if a==b:
+    print a`
+
+``import math
 import time
 x=time.clock()
 i=2
