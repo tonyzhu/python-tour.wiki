@@ -38,23 +38,23 @@ while True:
 ```
 import math
 import time
-x=time.clock()
+x=time.clock()    #开始计时，用于检验程序运行时间，与作业要求无关
 i=2
-count=0
+count=0           #count在这里用来查一共输出了多少回文素数，用于检测，与作业要求无关
 while i <10000000000:
-    if i!=2 and i%2==0:
+    if i!=2 and i%2==0:     #如果i是2的倍数且不是2本身，那么自加1后由continue重新回到循环开始，进行新的判断
         i+=1
         continue
-    if i!=5 and i%5==0:
+    if i!=5 and i%5==0:     #如果i是5的倍数且不是5本身，那么自加1后由continue重新回到循环开始，进行新的判断
         i+=1
         continue
-    a=str(i)
-    if a==a[::-1]:
-        if i!=11 and len(str(i))%2==0:
+    a=str(i)                
+    if a==a[::-1]:          #判断是否是回文
+        if i!=11 and len(str(i))%2==0:  #因为回文素数除了11之外都是偶数长度的，如不满足即进入到下一个数量级，回循环起始
             i=10**len(str(i))
             continue
         j=0
-        for k in range(3,int(math.sqrt(i))+1,2):
+        for k in range(3,int(math.sqrt(i))+1,2):   #被除数只用基数即可，因为偶数i都被过滤掉了
             if i%k==0:
                 i+=1
                 j+=1
@@ -63,7 +63,7 @@ while i <10000000000:
             count+=1
             print str(i),
     i+=1
-y=int(time.clock()-x)
+y=int(time.clock()-x)          #时间差
 print count
 print y
 ```
