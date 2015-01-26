@@ -1,6 +1,5 @@
 # 题目1
-.....
-
+```
 while True:
     print("Please input two num ...")
     a,b = raw_input().split(" ")
@@ -29,6 +28,7 @@ while True:
         # 输出素数
         if flag:
             print (i)
+```
 
 
 # 题目2
